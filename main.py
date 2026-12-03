@@ -183,7 +183,7 @@ class AdventureInputFilter(filter.CustomFilter):
         return metadata.star_cls.match_input(event)
 
 
-@register("textadventure", "YourName", "一个由 LLM 驱动的动态文字冒险小游戏", "1.4.1")
+@register("textadventure", "LumineStory", "一个由 LLM 驱动的动态文字冒险小游戏", "1.5.0")
 class TextAdventurePlugin(Star):
     """
     一个由LLM驱动的图文动态文字冒险游戏插件。
