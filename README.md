@@ -99,7 +99,7 @@
 
 ## 更新记录
 
-详见 [changelog.md](./changelog.md)。
+详见 [CHANGELOG.md](./CHANGELOG.md)。
 
 ## 免责声明
 
