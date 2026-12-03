@@ -1,5 +1,5 @@
 name: textadventure
-version: v1.0.0
+version: v1.5.0
 author: LumineStory
-desc: 一个动态文字冒险小游戏，由LLM作为游戏主持人。
+desc: 由 LLM 驱动的文字冒险小游戏，支持独立模型、多存档及图文输出。
 repo: https://github.com/oyxning/astrbot_plugin_textadventure
